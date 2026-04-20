@@ -1,0 +1,7 @@
+Akurasi,MSE (Training),Precision,Recall,F1 Score,aktivasi,learning rate,hidden layer,Config,Fitur yang digunakan
+0.7219710669077758,0.5786618444846293,0.4847774695157428,0.5738090870176725,0.5235666954382537,identity,0.001,"[150, 150, 150, 150]",Config 1,"['Tuition fees up to date', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 2nd sem (approved)']"
+0.7175141242937854,0.5979653353428787,0.48452518318504767,0.5686699381811229,0.520383940028365,identity,0.02,130,Config 2,"['Tuition fees up to date', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 2nd sem (approved)']"
+0.7153614457831325,0.6072351421188631,0.4867363089585312,0.5640460471704445,0.5177989701555276,identity,0.001,"[130, 130, 130, 130]",Config 3,"['Tuition fees up to date', 'Curricular units 1st sem (approved)', 'Curricular units 1st sem (grade)', 'Curricular units 2nd sem (approved)']"
+0.650994575045208,0.8322784810126582,0.47495636209120046,0.4977004728999776,0.46266773458933796,identity,0.001,"[150, 150, 150, 150]",Config 1,"['Curricular units 2nd sem (grade)', 'Admission grade']"
+0.655367231638418,0.8214016578749058,0.47352242664742666,0.5024377031419286,0.46671972753859253,identity,0.02,130,Config 2,"['Curricular units 2nd sem (grade)', 'Admission grade']"
+0.6423192771084337,0.8669250645994832,0.4784550340882337,0.48610095572487083,0.4512438425218306,identity,0.001,"[130, 130, 130, 130]",Config 3,"['Curricular units 2nd sem (grade)', 'Admission grade']"
